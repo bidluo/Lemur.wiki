@@ -4,11 +4,11 @@ Lemur uses a multi-module architecture. In Swift, this architectural decision ha
 
 SwiftUI, Apple's declarative user interface framework, comes with its own set of challenges when working in a multi-module architecture. SwiftUI requires the type of each view to be known at compile time, which can become a limitation when you want to return different views based on certain conditions. This is where `AnyView` comes into play.
 
-#What is `AnyView`?
+# What is `AnyView`?
 
 `AnyView` is a type-erased wrapper view that can be used to represent instances of different View types. It's an essential tool when dealing with SwiftUI in a multi-module architecture. It allows us to return different views while hiding their actual type. This gives us flexibility in structuring our code in a more modular way, but there are trade-offs which we will discuss later.
 
-Why Use `AnyView` in Multi-Module Architecture?
+# Why Use `AnyView` in Multi-Module Architecture?
 
 In order to achieve a multi module architecture `AnyView` has to be used to maintain a clean separation of concerns between the modules. Each module can define its own views, and we can compose these views together in higher-level modules without needing to know their specific type.
 
